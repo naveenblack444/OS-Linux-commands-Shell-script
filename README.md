@@ -595,6 +595,7 @@ fi
  ```
 ./psswdperm.sh
 ## OUTPUT
+<img width="990" height="97" alt="image" src="https://github.com/user-attachments/assets/493a8773-902c-4d93-b4be-8284f523399d" />
 
 # check if with file location
 cat>ifnested.sh 
@@ -642,6 +643,7 @@ fi
 ./ifnested.sh 
 ## OUTPUT
 
+<img width="727" height="160" alt="image" src="https://github.com/user-attachments/assets/6ee6dbd4-b9a9-47a7-9cb9-66da05790908" />
 
 
 # using numeric test comparisons
@@ -684,7 +686,9 @@ fi
 $ chmod 755 iftest.sh
  
 $ ./iftest.sh 
-##OUTPUT
+## OUTPUT
+<img width="877" height="133" alt="image" src="https://github.com/user-attachments/assets/3934c831-ac85-44cd-ad70-6ef280e633d6" />
+
 
 # check if a file
 cat > ifnested.sh 
@@ -733,7 +737,9 @@ fi
 $ chmod 755 ifnested.sh
  
 $ ./ifnested.sh 
-##OUTPUT
+## OUTPUT
+<img width="840" height="133" alt="image" src="https://github.com/user-attachments/assets/6e9c916b-060a-4abd-a465-ded1ae671571" />
+
 
 # looking for a possible value using elif
 cat elifcheck.sh 
@@ -762,6 +768,7 @@ $ chmod 755 elifcheck.sh
  
 $ ./elifcheck.sh 
 ## OUTPUT
+<img width="727" height="132" alt="image" src="https://github.com/user-attachments/assets/6183b762-92cd-45a4-8826-2c9841a6f9a0" />
 
 
 # testing compound comparisons
@@ -778,6 +785,7 @@ fi
 $ chmod 755 ifcompound.sh
 $ ./ifcompound.sh 
 ## OUTPUT
+<img width="757" height="128" alt="image" src="https://github.com/user-attachments/assets/b722616b-ca4c-4937-85cf-ba2bc00c3866" />
 
 # using the case command
 cat >casecheck.sh 
@@ -796,7 +804,10 @@ esac
 ```
 $ chmod 755 casecheck.sh 
  
-$ ./casecheck.sh 
+$ ./casecheck.sh
+## OUTPUT
+<img width="710" height="132" alt="image" src="https://github.com/user-attachments/assets/3025503b-6fa3-4e4c-a504-cb408340295e" />
+
  
 cat > whiletest
 ```bash
@@ -812,7 +823,9 @@ done
 $ chmod 755 whiletest.sh
  
 $ ./whiletest.sh
- 
+## OUTPUT
+<img width="673" height="413" alt="image" src="https://github.com/user-attachments/assets/2790aa0c-faae-40aa-95e6-def04285ae3c" />
+
  
 cat untiltest.sh 
 ```bash
@@ -825,8 +838,10 @@ var1=$[ $var1 - 25 ]
 done
 ``` 
 $ chmod 755 untiltest.sh
+## OUTPUT
  
- 
+<img width="495" height="223" alt="image" src="https://github.com/user-attachments/assets/c456198d-b50c-41eb-b880-17277921bd46" />
+
  
 cat forin1.sh 
 ```bash
@@ -839,7 +854,8 @@ done
  ```
  
 $ chmod 755 forin1.sh
- 
+## OUTPUT 
+<img width="903" height="287" alt="image" src="https://github.com/user-attachments/assets/67b7e23e-0ec7-4dcb-b024-8e388af6bcab" />
  
 cat forin2.sh 
 ```bash
@@ -852,6 +868,8 @@ done
  ```
  
 $ chmod 755 forin2.sh
+## OUTPUT
+<img width="835" height="196" alt="image" src="https://github.com/user-attachments/assets/564a26bc-f68a-4197-b313-7aa836b54e60" />
  
 cat forin2.sh 
 ```bash
