@@ -978,6 +978,7 @@ $ chmod 755 fornested1.sh
  
 $ ./fornested1.sh 
  ## OUTPUT
+<img width="738" height="471" alt="image" src="https://github.com/user-attachments/assets/164d2913-de13-4afa-8884-4ae8f9c3a785" />
 
  
 cat forbreak.sh 
@@ -995,6 +996,7 @@ done
 echo "The for loop is completed“
 ```
 ## OUTPUT
+<img width="823" height="190" alt="image" src="https://github.com/user-attachments/assets/a7486ef9-057d-4aeb-9ca4-a91fe1d7c0e4" />
 
 $ chmod 755 forbreak.sh
  
@@ -1020,7 +1022,8 @@ $ chmod 755 forcontinue.sh
  
 $ ./forcontinue.sh 
 ## OUTPUT
- 
+<img width="811" height="256" alt="image" src="https://github.com/user-attachments/assets/b4755c9b-9148-4f7e-8ca6-597f3599a467" />
+
 cat exread.sh 
 ```bash
 #!/bin/bash
@@ -1034,6 +1037,7 @@ $ chmod 755 exread.sh
  
 $ ./exread.sh 
 ## OUTPUT
+<img width="897" height="161" alt="image" src="https://github.com/user-attachments/assets/2fbd559e-5bad-4839-9a82-e21cc3a20a2d" />
 
 
  cat exread1.sh
@@ -1047,6 +1051,7 @@ $ chmod 755 exread1.sh
 
 ## OUTPUT
 
+<img width="955" height="165" alt="image" src="https://github.com/user-attachments/assets/0f818f30-852e-4483-a10f-8bdd3234a713" />
 
 
 $ ./exread1.sh 
@@ -1067,10 +1072,12 @@ echo "Usage: badtest1 a b"
 fi
 ```
 ## OUTPUT
+
  ./funcex.sh 
 
  
  ./funcex.sh 1 2
+<img width="785" height="156" alt="image" src="https://github.com/user-attachments/assets/573fdb95-c579-468a-b95d-ed864fa5382b" />
 
  
 cat argshift.sh
@@ -1085,7 +1092,8 @@ $ chmod 777 argshift.sh
 
 ## OUTPUT
 $ ./argshift.sh 1 2 3
- 
+ <img width="767" height="191" alt="image" src="https://github.com/user-attachments/assets/07dfb3b0-4e6a-4789-835f-324b09424ccd" />
+
  cat argshift1.sh
 ```bash
  #/bin/bash 
@@ -1102,6 +1110,7 @@ done
 $ chmod 777 argshift.sh
 ## OUTPUT
 $ ./argshift.sh 1 2 3
+<img width="778" height="185" alt="image" src="https://github.com/user-attachments/assets/f1c9891b-2e7d-4af1-9210-f778d00bbbe9" />
  
 cat argshift.sh
 ```bash
@@ -1115,7 +1124,8 @@ set +x
 ```
 ## OUTPUT
  ./argshift.sh 1 2 3
- 
+ <img width="766" height="541" alt="image" src="https://github.com/user-attachments/assets/255a5f08-db48-4c85-a0aa-5c4c31ca6677" />
+
  
 cat > nc.awk
 ```bash
@@ -1146,6 +1156,7 @@ ubcdfghj
 ```
 awk -f nc.awk data.dat
 ## OUTPUT 
+<img width="696" height="476" alt="image" src="https://github.com/user-attachments/assets/0b11c6c3-d98a-42eb-b87d-8ddaf94c18d0" />
  
 cat > palindrome.sh
 ```bash
@@ -1173,6 +1184,7 @@ else
 fi
 ```
 ## OUTPUT 
+<img width="718" height="155" alt="image" src="https://github.com/user-attachments/assets/dd8517a7-9510-49e9-8b4d-0c9d2e5085ab" />
 
 
 # RESULT:
