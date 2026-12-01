@@ -451,6 +451,8 @@ echo 'echo Hello World‘; exit 0 >> my-script.sh
 chmod 755 my-script.sh
 ./my-script.sh
 ## OUTPUT
+<img width="882" height="412" alt="image" src="https://github.com/user-attachments/assets/ea43c47b-5eb0-4a0f-a4fa-fe5584c9fb37" />
+
 
  
 cat << stop > herecheck.txt
@@ -463,6 +465,7 @@ stop
 
 cat herecheck.txt
 ## OUTPUT
+<img width="908" height="170" alt="image" src="https://github.com/user-attachments/assets/f7c8b824-2d23-49d8-83e6-b6468a69642e" />
 
 
 cat < scriptest.sh 
@@ -501,24 +504,30 @@ chmod 777 scriptest.sh
 ./scriptest.sh 1 2 3
 
 ## OUTPUT
+<img width="1028" height="565" alt="image" src="https://github.com/user-attachments/assets/e6f4f95e-312e-4081-a600-35fa924463d1" />
 
  
 ls file1
 ## OUTPUT
+<img width="1200" height="92" alt="image" src="https://github.com/user-attachments/assets/1b2c7a66-ac7d-4ee2-96f3-e6c5b8febef0" />
 
 echo $?
 ## OUTPUT 
+<img width="865" height="103" alt="image" src="https://github.com/user-attachments/assets/fc396e02-adbb-45b3-913b-157809927ffc" />
+
 ./one
 bash: ./one: Permission denied
  
 echo $?
 ## OUTPUT 
- 
+ <img width="802" height="190" alt="image" src="https://github.com/user-attachments/assets/2886443e-f089-43ad-bceb-a5a345c41479" />
+
 abcd
  
 echo $?
  ## OUTPUT
 
+<img width="651" height="181" alt="image" src="https://github.com/user-attachments/assets/f548ae3f-b130-45cd-81ae-69031ad4f417" />
 
  
 # mis-using string comparisons
@@ -550,6 +559,7 @@ echo "$val1 is less than $val2"
 fi
 ```
 ##OUTPUT
+<img width="630" height="382" alt="image" src="https://github.com/user-attachments/assets/b25bb3d1-a788-4595-8ea3-5266c03f14a1" />
 
 
 
@@ -557,6 +567,7 @@ chmod 755 strcomp.sh
  
 ./strcomp.sh 
 ## OUTPUT
+<img width="675" height="96" alt="image" src="https://github.com/user-attachments/assets/63fcaf32-38c2-4623-9033-a96f31f39724" />
 
 
 # check file ownership
