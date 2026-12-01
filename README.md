@@ -839,12 +839,10 @@ done
 ``` 
 $ chmod 755 untiltest.sh
 ## OUTPUT
- 
+ cat forin1.sh 
 <img width="495" height="223" alt="image" src="https://github.com/user-attachments/assets/c456198d-b50c-41eb-b880-17277921bd46" />
 
- 
-cat forin1.sh 
-```bash
+ ```bash
 \#!/bin/bash
 \#basic for command
 for test in Alabama Alaska Arizona Arkansas California Colorado
@@ -855,9 +853,9 @@ done
  
 $ chmod 755 forin1.sh
 ## OUTPUT 
+cat forin2.sh
 <img width="903" height="287" alt="image" src="https://github.com/user-attachments/assets/67b7e23e-0ec7-4dcb-b024-8e388af6bcab" />
  
-cat forin2.sh 
 ```bash
 \#!/bin/bash
 \# another example of how not to use the for command
@@ -868,11 +866,11 @@ done
  ```
  
 $ chmod 755 forin2.sh
+cat forin2.sh 
 ## OUTPUT
 <img width="835" height="196" alt="image" src="https://github.com/user-attachments/assets/564a26bc-f68a-4197-b313-7aa836b54e60" />
  
-cat forin2.sh 
-```bash
+ ```bash
 \#!/bin/bash
 \# another example of how not to use the for command
 for test in I don't know if this'll work
@@ -894,7 +892,9 @@ echo "word:$test"
 done
 ```
 $ ./forin3.sh 
- 
+## OUTPUT
+<img width="637" height="288" alt="image" src="https://github.com/user-attachments/assets/f8b04520-b306-4608-a759-976c4701bb48" />
+
 cat forin1.sh 
 ```bash
 #!/bin/bash
@@ -907,6 +907,8 @@ done
 $ chmod 755 forin1.sh
 
 ## OUTPUT
+<img width="767" height="315" alt="image" src="https://github.com/user-attachments/assets/04738dab-ee3c-44ea-8083-113600154a2b" />
+
 cat forinfile.sh 
 ```bash
 #!/bin/bash
@@ -928,6 +930,7 @@ Bhadrachalam
 Khammam
 
 ## OUTPUT
+<img width="767" height="315" alt="image" src="https://github.com/user-attachments/assets/a29d8169-4dfd-4d50-bb14-b44dfb349d27" />
 
 
 cat forctype.sh 
@@ -942,6 +945,7 @@ done
 $ chmod 755 forctype.sh
 $ ./forctype.sh 
 ## OUTPUT
+<img width="746" height="248" alt="image" src="https://github.com/user-attachments/assets/b04f0725-926e-4e72-bcf3-7e286b9bbb52" />
 
 cat forctype1.sh 
 ```bash
@@ -955,6 +959,7 @@ done
 $ chmod 755 forctype.sh
 $ ./forctype1.sh 
 ## OUTPUT
+<img width="710" height="251" alt="image" src="https://github.com/user-attachments/assets/843f6951-493a-42fe-80ee-11a3baf514ef" />
 
 cat fornested1.sh 
 ```bash
